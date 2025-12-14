@@ -33,3 +33,10 @@ docker run -d -p 80:80 static_website
 
 
 ```
+
+=======
+
+# docker-file-with-ecs-and-ecr-
+
+This is an project which uses docker file and uploads to ecr and ecs
+65f51609973ec41cfe3d3898ac198d4688c0a90c
